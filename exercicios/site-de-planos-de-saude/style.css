@@ -1,0 +1,217 @@
+.body {
+    font-size: 16px;
+}
+
+.superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #31849B;
+    padding: 10px;
+    height: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: white;
+}
+
+.superior h1 {
+    margin: 0;
+}
+
+.logo {
+    position: relative;
+    right: 30px;
+    top: 50px;
+}
+
+.logo img {
+    width: 300px;
+    height: 150px;
+    opacity: 0.5;
+    border: dashed;
+    border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.banner {
+    width: 50%;
+    border: 1px solid black;
+}
+
+.banner img {
+    width: 600px;
+    height: 350px;
+    padding: 10px;
+    margin: 20px;
+    border: 1px solid black;
+}
+
+/* CARDS */
+.cards-proprios {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0 5px 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5em;
+}
+
+.card-proprio {
+    border: 1px solid black;
+    width: 33%;
+    height: 650px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+}
+
+.menu {
+    background-color: lightgreen;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Tahoma;
+    font-size: 1.2rem;
+}
+
+.menu nav h1 {
+    font-weight: bold;
+    text-align: center;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    padding: 20px 0 20px 0;
+    font-size: 1.3rem;
+}
+
+a:link {
+    color: #828282;
+}
+
+a:hover {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.areas {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 40%;
+}
+
+/* DESUSO APÓS BOOTSTRAP */
+/* .card{
+    height: 5rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+} */
+
+.area1 {
+    background-color: lightblue;
+}
+
+.area2 {
+    margin-top: 10px;
+    background-color: lightpink;
+}
+
+/*FORMULARIO*/
+
+.apresentacao {
+    display: flex;
+    flex-direction: column;
+}
+
+.apresentacao form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: block;
+}
+
+input {
+    width: 100%;
+    margin-top: 1px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    color: white;
+    background-color: #E36C0A;
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    align-items: center;
+}
+
+
+@media (max-width: 768px) {
+    .cards-proprios {
+        flex-direction: column;
+    }
+
+    .card-proprio {
+        width: 100%;
+    }
+
+    .contato {
+        display: none;
+    }
+
+    .logo {
+        align-items: center;
+        margin: auto;
+        height: auto;
+        position: absolute;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .banner {
+        width: 70%;
+        border: 1px solid black;
+    }
+
+    .banner img {
+        width: 200px;
+        height: 100px;
+        padding: 10px;
+        margin: 20px;
+        border: 1px solid black;
+    }
+
+}

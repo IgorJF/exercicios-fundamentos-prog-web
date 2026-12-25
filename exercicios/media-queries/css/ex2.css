@@ -1,0 +1,12 @@
+/* Igor Jorge Ferraz */
+
+.escondida{
+    background-color: yellow;
+    padding: 10px;
+}
+
+@media (max-width: 600px){
+    .escondida{
+        display: none;
+    }
+}

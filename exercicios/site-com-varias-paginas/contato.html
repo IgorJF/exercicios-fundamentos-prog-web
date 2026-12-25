@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <nav>
+        <div align="center">
+            <nav>
+                <a href="pagina01.html" target="_blank">Planejamento de Web Site</a>
+                |
+                <a href="pagina02.html" target="_blank">Padrões Web</a>
+                |
+                <a href="pagina03.html" target="_blank">Web 3.0</a>
+                |
+                <a href="contato.html" target="_blank">Fale Conosco</a>
+            </nav>
+        </div>
+    </nav>
+    
+    <div align="center">
+        <h2>Fale Conosco</h2>
+    </div>
+
+    <center>
+        <form action="DadosContato.html" method="get">
+            <table cellpadding="5px">
+                <tr>
+                    <td>
+                        <label for="nome">Nome Completo:</label><br>
+                        <input type="text" name="nome" placeholder="Digite o seu nome completo" size="50" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="email">E-Mail:</label><br>
+                        <input type="text" name="email" placeholder="Digite o seu email" size="50" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="senha">Senha:</label><br>
+                        <input type="password" name="senha" placeholder="Digite a sua senha" size="50" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="cpf">CPF:</label><br>
+                        <input type="text" name="cpf" placeholder="Digite no formato XXX.XXX.XXX-XX" size="50" pattern="[0-9]{3}\.\d{3}\.[0-9]{3}-\d{2}" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="endereço">Endereço:</label><br>
+                        <input type="text" name="endereço" placeholder="Digite o seu endereço completo" size="50" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="datanascimento">Data de Nascimento:</label><br>
+                        <input type="date" name="datanascimento" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="url">Rede Social:</label><br>
+                        <input type="url" name="url" placeholder="Digite a url da sua rede social" size="50" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="ano">Ano Primeiro Emprego:</label><br>
+                        <input type="text" name="ano" placeholder="Digite o ano do seu primeiro emprego" size="50" pattern="[0-9]{4}" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="estadocivil">Estado Civil:</label><br>
+                        <input type="radio" name="estadocivil" value="solteiro">Solteiro<br>
+                        <input type="radio" name="estadocivil" value="casado">Casado<br>
+                        <input type="radio" name="estadocivil" value="uniao">União Estável
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="tecnologias">Tecnologias Preferidas:</label><br>
+                        <input type="checkbox" name="tecnologias" value="lingc">Linguagem C<br>
+                        <input type="checkbox" name="tecnologias" value="cplus">C++<br>
+                        <input type="checkbox" name="tecnologias" value="python">Python<br>
+                        <input type="checkbox" name="tecnologias" value="javascript">Javascript<br>
+                        <input type="checkbox" name="tecnologias" value="java">Java<br>
+                        <input type="checkbox" name="tecnologias" value="php">PHP
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="profissao">Profissão:</label><br>
+                        <select name="profissao">
+                            <option value=""></option>
+                            <option value="programador">Programador</option>
+                            <option value="medico">Médico</option>
+                            <option value="advogado">Advogado</option>
+                            <option value="professor">Professor</option>
+                            <option value="engenheiro">Engenheiro</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="mensagem">Mensagem de Contato:</label><br>
+                        <textarea name="mensagem" cols="50" rows="5" placeholder="Digite a sua mensagem"></textarea>
+                    </td>
+                </tr>
+                <tr align="center">
+                    <td>
+                        <input type="submit" name="enviar" value="Enviar">
+                        <input type="reset" name="limpar" value="Limpar">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </center>
+</body>
+
+</html>

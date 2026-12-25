@@ -1,0 +1,32 @@
+body{
+    background-color: #E0EEEE;
+    width: 750px;
+    border: solid 4px #696969;
+    border-style: dashed;
+    padding: 5px;
+    margin: 20px 50px 50px 100px;
+}
+
+h1{
+    color: #27408B;
+    border-top: 2px solid #8B7D7B;
+    border-bottom: solid 2px #8B7D7B;
+    padding-left: 30px;
+}
+
+h2{
+    border: 1px;
+    border-style: dotted;
+}
+
+p{
+    text-indent: 15px;
+    border-left: solid 2px #FFD700;
+    margin: 15px;
+    padding: 10px;
+}
+
+.classediv{
+    border: double 2px #A52A2A;
+    background-color: #F8F8FF;
+}

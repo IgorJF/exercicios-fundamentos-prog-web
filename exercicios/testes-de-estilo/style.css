@@ -1,0 +1,54 @@
+nav{
+    display: flex;
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+
+nav h1{
+    margin-left: 20px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    margin-right: 20px;
+}
+
+li{
+    margin-left: 10px;
+}
+
+.banner{
+    height: 400px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    border: 1px solid black;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px;
+}
+
+.card{
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+}
+
+.card h1{
+    text-align: 30px;
+}
+
+footer{
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
